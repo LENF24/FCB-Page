@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FCB - Geschichte</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">FCB HUB</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="history.html" class="active">Geschichte</a></li>
+                <li><a href="stadium.html">Stadion</a></li>
+                <li><a href="trophies.html">Erfolge</a></li>
+            </ul>
+        </nav>
+        <button onclick="logout()" class="logout-btn">ABMELDEN</button>
+    </header>
+
+    <div class="hero" style="height: 40vh; background-image: linear-gradient(to right, var(--blau), var(--grana));">
+        <div class="hero-content">
+            <h1>1899</h1>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="card">
+            <h2 style="color: var(--gold);">Die Gründung</h2>
+            <br>
+            <p id="hist-p1" contenteditable="true" class="editable">
+                Am 29. November 1899 gründete Hans Gamper den FC Barcelona. Was als Treffen von Fußballliebhabern
+                begann,
+                wurde zum größten Sportverein der Welt.
+            </p>
+        </div>
+        <div class="card">
+            <h2 style="color: var(--gold);">Katalanische Identität</h2>
+            <br>
+            <p id="hist-p2" contenteditable="true" class="editable">
+                Der Verein war schon immer mehr als nur Fußball. Während schwieriger politischer Zeiten in Spanien
+                war das Stadion einer der wenigen Orte, wo Katalanisch gesprochen werden durfte.
+            </p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

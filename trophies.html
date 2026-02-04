@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FCB - Erfolge</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">FCB HUB</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="history.html">Geschichte</a></li>
+                <li><a href="stadium.html">Stadion</a></li>
+                <li><a href="trophies.html" class="active">Erfolge</a></li>
+            </ul>
+        </nav>
+        <button onclick="logout()" class="logout-btn">ABMELDEN</button>
+    </header>
+
+    <div class="hero" style="height: 40vh; background: #1a1a1a;">
+        <div class="hero-content">
+            <h1 style="color: var(--gold);">TITEL & REKORDE</h1>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="card" style="border-left-color: var(--gold);">
+            <h3 id="trophy-h1" contenteditable="true">International</h3>
+            <ul class="editable" id="trophy-list-int" contenteditable="true" style="line-height: 2;">
+                <li>5x UEFA Champions League</li>
+                <li>3x FIFA Klub-WM</li>
+                <li>5x UEFA Super Cup</li>
+            </ul>
+        </div>
+
+        <div class="card" style="border-left-color: var(--grana);">
+            <h3 id="trophy-h2" contenteditable="true">National</h3>
+            <ul class="editable" id="trophy-list-nat" contenteditable="true" style="line-height: 2;">
+                <li>27x La Liga Meister</li>
+                <li>31x Copa del Rey (Rekord)</li>
+                <li>14x Spanischer Supercup</li>
+            </ul>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

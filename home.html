@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FCB - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FCB HUB</div>
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="history.html">Geschichte</a></li>
+                <li><a href="stadium.html">Stadion</a></li>
+                <li><a href="trophies.html">Erfolge</a></li>
+            </ul>
+        </nav>
+        <button onclick="logout()" class="logout-btn">ABMELDEN</button>
+    </header>
+
+    <div class="hero"
+        style="background-image: url('https://images.unsplash.com/photo-1510568102-7c39050095f9?q=80&w=2070');">
+        <div class="hero-content">
+            <h1 id="home-title" contenteditable="true">VISCA EL BARÇA</h1>
+            <p id="home-sub" contenteditable="true" style="font-size: 1.5rem;">Willkommen zurück, E.Ipek</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="card">
+            <h3>News Feed</h3>
+            <p id="news-text" contenteditable="true" class="editable">
+                Klicke hier, um die neuesten Nachrichten über den Verein zu bearbeiten.
+                Die Saison läuft hervorragend und die Jugendakademie produziert neue Talente.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Schnellzugriff</h3>
+            <p>Nutze das Menü oben, um zu den Details zu gelangen.</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

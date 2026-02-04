@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FCB Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="login-screen" class="fullscreen-container">
+        <div class="login-box">
+            <h1 style="color: var(--gold); margin-bottom: 10px;">FC BARCELONA</h1>
+            <p style="margin-bottom: 20px;">Interner Bereich</p>
+            <input type="text" id="username" placeholder="Benutzername">
+            <input type="password" id="password" placeholder="Passowrt">
+            <button onclick="performLogin()">ANMELDEN</button>
+            <p id="error-txt" style="color:red; margin-top:10px; font-size: 0.8rem;"></p>
+        </div>
+    </div>
+
+    <div id="loader-screen" class="fullscreen-container" style="display: none; background: var(--dark);">
+        <div class="loader-content" style="text-align: center;">
+            <div class="barca-spinner"></div>
+            <h2 style="color: white;">Verbinde mit Server...</h2>
+        </div>
+    </div>
+
+    <div id="transition-overlay" class="fullscreen-container" style="display: none; opacity: 0; z-index: 3000;"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FCB - Stadion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">FCB HUB</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="history.html">Geschichte</a></li>
+                <li><a href="stadium.html" class="active">Stadion</a></li>
+                <li><a href="trophies.html">Erfolge</a></li>
+            </ul>
+        </nav>
+        <button onclick="logout()" class="logout-btn">ABMELDEN</button>
+    </header>
+
+    <div class="hero"
+        style="height: 50vh; background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Camp_Nou_aerial_%28cropped%29.jpg/1200px-Camp_Nou_aerial_%28cropped%29.jpg');">
+        <div class="hero-content">
+            <h1 id="stad-title" contenteditable="true">SPOTIFY CAMP NOU</h1>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="card">
+            <h3>Architektur & Daten</h3>
+            <p id="stad-info" contenteditable="true" class="editable">
+                Eröffnet: 1957.<br>
+                Kapazität: ca. 99.354 Zuschauer.<br>
+                Es wird aktuell massiv renoviert, um das modernste Sportareal der Welt zu werden ("Espai Barça").
+            </p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
